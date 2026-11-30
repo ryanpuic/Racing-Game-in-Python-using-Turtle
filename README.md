@@ -1,11 +1,7 @@
-# Racing-Game-in-Python-using-Turtle
-Final Project for CS 111 at UIC (Spring 2026). Collaborated as a group with 2 other members to implement features such as vector-based movement, CPU functionality, and menu design using Python's built-in Turtle library.
-
-# Project Title
+# Racing Game in Python (using Turtle)
 
 ## Overview
-A brief, accessible explanation of the project,
-its purpose, and what it accomplishes.
+Final Project for CS 111 at UIC (Spring 2026). Collaborated as a group with 2 other members to implement features such as vector-based movement, CPU functionality, and menu design using Python's built-in Turtle library.
 
 ## Table of Contents
 - [Features](#features)
@@ -17,30 +13,30 @@ its purpose, and what it accomplishes.
 - [Reflections](#reflections)
 - [Next Steps](#next-steps)
 - [Conclusion](#conclusion)
-- [References](#references)
 
 ## Features
-- Feature 1
-- Feature 2
-- Feature 3
+- Vector-based movement
+- Hard-coded CPU with multiple difficulty settings
+- Complete menu and 3 selectable maps
 
 ## Technologies
-- Programming languages
-- Libraries and frameworks
-- Development tools
-- Relevant technical concepts
+- Python
+- Turtle Library
+- Coded using Zybook's IDE
+- Use of vectors, multivariable management, and real-time handling.
 
 ## Contributors
-Author(s) and individual contributions.
+Me (Ryan Payawal) + 2 other contributors are credited for the work shown. Due to privacy reasons, they will remain anonymous.
 
 ## Demonstration
 Screenshots, diagrams, and/or video demonstrations.
 
 ## Installation and Usage
-Instructions for compiling and running the project.
+First, download main.py + all accompanying elements of the game encompassed within the folder. 
+You can then run the main code using any modern python IDE (as of Nov 2026)
 
 ## Outcome
-What the completed project successfully accomplishes.
+As an outgoing remark, the project was a success according to the goal: to deliver a fully functional game using python's built in turtle library.
 
 ## Reflections
 Technical challenges, design decisions, tradeoffs,
@@ -50,7 +46,4 @@ and skills developed throughout the project.
 Potential future improvements.
 
 ## Conclusion
-Brief closing statement and invitation for feedback.
-
-## References
-External resources and acknowledgments.
+In retrospe

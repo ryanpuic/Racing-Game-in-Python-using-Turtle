@@ -23,7 +23,7 @@ Final Project for CS 111 at UIC (Spring 2026). Collaborated as a group with 2 ot
 - Python
 - Turtle Library
 - Coded using Zybook's IDE
-- Use of vectors, multivariable management, and real-time handling.
+- Use of vectors, multivariable management, at least 3 event-driven components, real-time handling.
 
 ## Contributors
 Me (Ryan Payawal) + 2 other contributors are credited for the work shown. Due to privacy reasons, they will remain anonymous.

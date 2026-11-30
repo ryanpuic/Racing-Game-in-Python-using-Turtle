@@ -29,7 +29,7 @@ Final Project for CS 111 at UIC (Spring 2026). Collaborated as a group with 2 ot
 Me (Ryan Payawal) + 2 other contributors are credited for the work shown. Due to privacy reasons, they will remain anonymous.
 
 ## Demonstration
-Screenshots, diagrams, and/or video demonstrations.
+
 
 ## Installation and Usage
 First, download main.py + all accompanying elements of the game encompassed within the folder. 
@@ -39,11 +39,10 @@ You can then run the main code using any modern python IDE (as of Nov 2026)
 As an outgoing remark, the project was a success according to the goal: to deliver a fully functional game using python's built in turtle library.
 
 ## Reflections
-Technical challenges, design decisions, tradeoffs,
-and skills developed throughout the project.
+I definitely learned a lot during this project. One of the things that this project really taught me, along with collaboration, was working on code to meet deadlines for milestones within the projects. I brought this discipline into subsequent projects and it makes every new task more manageable by breaking up the workload more evenly.
 
 ## Next Steps
-Potential future improvements.
+As it is, I will leave this project in the state that it is, imperfections and all. Some things that I would remake, from the ground up, would be a totally redesigned front end (this was a prototype that proved a working model) and optimized gameplay outside of bug fixes and other tweaks.
 
 ## Conclusion
-In retrospe
+In retrospect, this was a big momentum swing for my personal exposure to working as a team collaboratively. We ended up being compared to other submissions in the class for a chance for exemption from the final exam, which we achieved! Hooray!

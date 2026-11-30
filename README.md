@@ -37,7 +37,7 @@ Screenshots:
 
 ## DEMONSTRATION VIDEO
 
-[![Watch the demonstration](images/ss1.png)](https://youtu.be/hmDOKT3Te60)
+[![Watch the demonstration](images/ss1.PNG)](https://youtu.be/hmDOKT3Te60)
 
 *Click the image above to watch the demonstration.*
 

@@ -29,7 +29,17 @@ Final Project for CS 111 at UIC (Spring 2026). Collaborated as a group with 2 ot
 Me (Ryan Payawal) + 2 other contributors are credited for the work shown. Due to privacy reasons, they will remain anonymous.
 
 ## Demonstration
+Screenshots:
 
+<img width="383" height="255" alt="ss4" src="https://github.com/user-attachments/assets/78de2047-895a-4be2-ae4d-213df66fd8ef" />
+<img width="403" height="284" alt="ss3" src="https://github.com/user-attachments/assets/5ec95c1b-9ebb-4fb2-8615-ddec982f3a8a" />
+<img width="403" height="284" alt="ss2" src="https://github.com/user-attachments/assets/3a62c73e-4e0a-4627-8634-7aaac180c34d" />
+
+## DEMONSTRATION VIDEO
+
+[![Watch the demonstration](images/ss1.png)](https://youtu.be/hmDOKT3Te60)
+
+*Click the image above to watch the demonstration.*
 
 ## Installation and Usage
 First, download main.py + all accompanying elements of the game encompassed within the folder. 
